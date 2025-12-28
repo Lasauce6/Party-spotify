@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--background: #121212;
+	--foreground: #ffffff;
+	--accent: #1DB954;
+	--card: #181818;
+	--text-base: #e1e1e1;
+	--text-sub: #a3a3a3;
+}
+
+body {
+	background-color: var(--background);
+	color: var(--foreground);
+	font-family: 'Arial', sans-serif;
+}
+
+::-webkit-scrollbar {
+	width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+	background-color: var(--accent);
+	border-radius: 4px;
+}
+
+.track-card {
+	transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.track-card:hover {
+	transform: translateX(4px);
+	background-color: #222222;
+}
+
+.button-add {
+	transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.button-add:hover {
+	background-color: #1ed760;
+	transform: scale(1.05);
+}
+
